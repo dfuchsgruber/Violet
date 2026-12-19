@@ -7,7 +7,7 @@ import argparse
 from collections import defaultdict
 from symbols import parse_symbols
 import pickle
-from constants import SRC_ROOT
+from constants import SRC_ROOT, MAPS_ROOT
 import os
 import re
 
@@ -33,7 +33,11 @@ def get_treasure_map_locations() -> defaultdict:
                     matches = list(re.findall('give_treasure_map (.*)', content, flags=re.M))
                     if len(matches):
                         # Reconstruct the bank and map idx and context from the path
-                        bank, map_idx = re.findall(f'{SRC_ROOT}/(.*?)/(.*?)/.*', filepath)[0]
+                        map_match = re.findall(f'{MAPS_ROOT}/(.*?)/(.*?)/.*', filepath)
+                        if len(map_match) == 0:
+                            bank, map_idx = None, None
+                        else:
+                            bank, map_idx = map_match[0]
                         treasure_map_idx = [t for t in matches[0].split(' ') if 'treasure_map_idx' in t][0].split('=')[1].strip()
                         idx_to_location[string_to_int(treasure_map_idx)].append({
                             'type' : 'script',

@@ -5806,6 +5806,17 @@ const trainer trainers[TRAINER_CNT] = {
         .pokemon_cnt = ARRAY_COUNT(trainer_party_x217_route_2_clouds_treasure_hunter_1),
         .party = trainer_party_x217_route_2_clouds_treasure_hunter_1,
     },
+    [0x218] = {
+        .trainerclass = TRAINERCLASS_SCHATZSUCHER,
+        .encounter = 0x0,
+        .gender = 0,
+        .sprite = 101,
+        .name = LANGDEP(PSTRING("Mobias"), PSTRING("Mobias")),
+        .ai = TRAINER_AI_NO_EFFECTLESS_OR_NEGATIVE_EFFECTS,
+        .rematch_flag_idx = 368,
+        .pokemon_cnt = ARRAY_COUNT(trainer_party_x218_desert_village_clouds_treasure_hunter),
+        .party = trainer_party_x218_desert_village_clouds_treasure_hunter,
+    },
 
 
 

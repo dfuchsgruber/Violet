@@ -2833,4 +2833,8 @@ const trainer_pokemon trainer_party_restaurant_dummy[] = {
 	{.level = 5, .species = POKEMON_MEW},
 };
 
+const trainer_pokemon trainer_party_x218_desert_village_clouds_treasure_hunter[] = {
+	{.level = 38, .species = POKEMON_BRONZONG},
+};
+
 #endif

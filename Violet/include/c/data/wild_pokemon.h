@@ -3814,6 +3814,61 @@ static const wild_pokemon_entry wild_pokemon_moon_tower_entries[12] = {
 static const wild_pokemon_habitat wild_pokemon_moon_tower_grass = {
     .frequency = 6, .data = wild_pokemon_moon_tower_entries};
 
+static const wild_pokemon_entry wild_pokemon_desert_village_clouds_grass_entries[12] = {
+    [WILD_POKEMON_DENSITY_GRASS_0_20_PERCENT] =
+        {.level_min = 28, .level_max = 32, .species = POKEMON_SANDAN},
+    [WILD_POKEMON_DENSITY_GRASS_1_20_PERCENT] =
+        {.level_min = 28, .level_max = 31, .species = POKEMON_WABLU},
+    [WILD_POKEMON_DENSITY_GRASS_2_10_PERCENT] =
+        {.level_min = 28, .level_max = 32, .species = POKEMON_PUPPANCE},
+    [WILD_POKEMON_DENSITY_GRASS_3_10_PERCENT] =
+        {.level_min = 28, .level_max = 31, .species = POKEMON_BRONZEL},
+    [WILD_POKEMON_DENSITY_GRASS_4_10_PERCENT] =
+        {.level_min = 28, .level_max = 31, .species = POKEMON_DARTIRI},
+    [WILD_POKEMON_DENSITY_GRASS_5_10_PERCENT] =
+        {.level_min = 28, .level_max = 31, .species = POKEMON_STARAVIA},
+    [WILD_POKEMON_DENSITY_GRASS_6_5_PERCENT] =
+        {.level_min = 28, .level_max = 32, .species = POKEMON_SANDAN},
+    [WILD_POKEMON_DENSITY_GRASS_7_5_PERCENT] =
+        {.level_min = 29, .level_max = 32, .species = POKEMON_BRONZEL},
+    [WILD_POKEMON_DENSITY_GRASS_8_4_PERCENT] =
+        {.level_min = 30, .level_max = 33, .species = POKEMON_KLEINSTEIN},
+    [WILD_POKEMON_DENSITY_GRASS_9_4_PERCENT] =
+        {.level_min = 29, .level_max = 33, .species = POKEMON_WABLU},
+    [WILD_POKEMON_DENSITY_GRASS_10_1_PERCENT] =
+        {.level_min = 30, .level_max = 33, .species = POKEMON_DARTIGNIS},
+    [WILD_POKEMON_DENSITY_GRASS_11_1_PERCENT] =
+        {.level_min = 33, .level_max = 34, .species = POKEMON_SANDAMER},
+};
+
+
+static const wild_pokemon_habitat wild_pokemon_desert_village_clouds_grass = {
+    .frequency = 31, .data = wild_pokemon_desert_village_clouds_grass_entries,
+};
+
+
+    
+static const wild_pokemon_entry wild_pokemon_desert_village_clouds_other_entries[5] = {
+    [WILD_POKEMON_DENSITY_OTHER_0_30_PERCENT] =
+        {.level_min = 35, .level_max = 37, .species = POKEMON_BRONZEL},
+    [WILD_POKEMON_DENSITY_OTHER_1_25_PERCENT] =
+        {.level_min = 35, .level_max = 37, .species = POKEMON_SANDAMER},
+    [WILD_POKEMON_DENSITY_OTHER_2_20_PERCENT] =
+        {.level_min = 35, .level_max = 37, .species = POKEMON_GEOROK},
+    [WILD_POKEMON_DENSITY_OTHER_3_15_PERCENT] =
+        {.level_min = 35, .level_max = 37, .species = POKEMON_SANDAMER},
+    [WILD_POKEMON_DENSITY_OTHER_4_10_PERCENT] =
+        {.level_min = 37, .level_max = 40, .species = POKEMON_BRONZONG},
+};
+
+
+
+
+static const wild_pokemon_habitat wild_pokemon_desert_village_clouds_other = {
+    .frequency = 200, .data = wild_pokemon_desert_village_clouds_other_entries};
+
+
+
 
 const wild_pokemon_data wild_pokemon[] = {
     {
@@ -4458,6 +4513,10 @@ const wild_pokemon_data wild_pokemon[] = {
     },
     {
         .bank = 38, .map = 2, .grass = &wild_pokemon_moon_tower_grass,
+    },
+    {
+        .bank = 37, .map = 3, .grass = &wild_pokemon_desert_village_clouds_grass,
+        .other = &wild_pokemon_desert_village_clouds_other,
     },
 
     // Sentinel value to indicate the end of the array

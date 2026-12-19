@@ -200,6 +200,7 @@ static const worldmap_position_bank worldmap_postition_bank_37_basis_trockentag 
     [0] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
     [1] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
     [2] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
+    [3] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
 };
 
 static const worldmap_position_bank worldmap_position_bank_8_kaskada = {

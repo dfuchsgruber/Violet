@@ -1392,6 +1392,11 @@
 				"map_desert_village_pokestop_restaurant",
 				"src/map/banks/37/2/map_desert_village_pokestop_restaurant.pms",
 				"MAP_DESERT_VILLAGE"
+			],
+			"3": [
+				"map_desert_village_clouds",
+				"src/map/banks/37/3/map_desert_village_clouds.pms",
+				"MAP_DESERT_VILLAGE"
 			]
 		},
 		"38": {
@@ -2456,6 +2461,10 @@
 		"map_footer_moon_tower_inside": [
 			206,
 			"src/map/banks/38/2/map_footer_moon_tower_inside.pms"
+		],
+		"map_footer_desert_village_clouds": [
+			207,
+			"src/map/banks/37/3/map_footer_desert_village_clouds.pms"
 		]
 	},
 	"tilesets_primary": {
@@ -2571,7 +2580,8 @@
 		"maptileset_cloud_swamp": "src/map/tileset/maptileset_cloud_swamp.pms",
 		"maptileset_cloud_forest": "src/map/tileset/maptileset_cloud_forest.pms",
 		"maptileset_clouds_sun_moon_tower_outside": "src/map/tileset/maptileset_clouds_sun_moon_tower_outside.pms",
-		"maptileset_sun_moon_tower_inside": "src/map/tileset/maptileset_sun_moon_tower_inside.pms"
+		"maptileset_sun_moon_tower_inside": "src/map/tileset/maptileset_sun_moon_tower_inside.pms",
+		"maptileset_clouds_pyramid": "src/map/tileset/maptileset_clouds_pyramid.pms"
 	},
 	"gfxs_primary": {
 		"gfx_maptileset12Tiles": "asset/gfx/tileset/gfx_maptileset12.png",
@@ -2677,6 +2687,7 @@
 		"gfx_maptileset_cloud_swampTiles": "asset/gfx/tileset/gfx_maptileset_cloud_swamp.png",
 		"gfx_maptileset_cloud_forestTiles": "asset/gfx/tileset/gfx_maptileset_cloud_forest.png",
 		"gfx_maptileset_clouds_sun_moon_tower_outsideTiles": "asset/gfx/tileset/gfx_maptileset_clouds_sun_moon_tower_outside.png",
-		"gfx_maptileset_clouds_sun_moon_tower_insideTiles": "asset/gfx/tileset/gfx_maptileset_clouds_sun_moon_tower_inside.png"
+		"gfx_maptileset_clouds_sun_moon_tower_insideTiles": "asset/gfx/tileset/gfx_maptileset_clouds_sun_moon_tower_inside.png",
+		"gfx_maptileset_clouds_pyramidTiles": "asset/gfx/tileset/gfx_maptileset_clouds_pyramid.png"
 	}
 }
