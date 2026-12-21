@@ -1,0 +1,398 @@
+{
+	"data": {
+		"width": 8,
+		"height": 11,
+		"border_width": 1,
+		"border_height": 1,
+		"border": [
+			[
+				{
+					"block_idx": 640,
+					"level": 0
+				}
+			]
+		],
+		"blocks": [
+			[
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 655,
+					"level": 1
+				},
+				{
+					"block_idx": 653,
+					"level": 1
+				},
+				{
+					"block_idx": 653,
+					"level": 1
+				},
+				{
+					"block_idx": 653,
+					"level": 1
+				},
+				{
+					"block_idx": 653,
+					"level": 1
+				},
+				{
+					"block_idx": 655,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				}
+			],
+			[
+				{
+					"block_idx": 655,
+					"level": 1
+				},
+				{
+					"block_idx": 663,
+					"level": 1
+				},
+				{
+					"block_idx": 681,
+					"level": 1
+				},
+				{
+					"block_idx": 664,
+					"level": 1
+				},
+				{
+					"block_idx": 661,
+					"level": 1
+				},
+				{
+					"block_idx": 681,
+					"level": 1
+				},
+				{
+					"block_idx": 663,
+					"level": 1
+				},
+				{
+					"block_idx": 655,
+					"level": 1
+				}
+			],
+			[
+				{
+					"block_idx": 663,
+					"level": 1
+				},
+				{
+					"block_idx": 671,
+					"level": 1
+				},
+				{
+					"block_idx": 688,
+					"level": 1
+				},
+				{
+					"block_idx": 694,
+					"level": 1
+				},
+				{
+					"block_idx": 695,
+					"level": 1
+				},
+				{
+					"block_idx": 688,
+					"level": 1
+				},
+				{
+					"block_idx": 671,
+					"level": 1
+				},
+				{
+					"block_idx": 663,
+					"level": 1
+				}
+			],
+			[
+				{
+					"block_idx": 671,
+					"level": 1
+				},
+				{
+					"block_idx": 679,
+					"level": 12
+				},
+				{
+					"block_idx": 696,
+					"level": 12
+				},
+				{
+					"block_idx": 702,
+					"level": 1
+				},
+				{
+					"block_idx": 703,
+					"level": 1
+				},
+				{
+					"block_idx": 696,
+					"level": 12
+				},
+				{
+					"block_idx": 679,
+					"level": 12
+				},
+				{
+					"block_idx": 671,
+					"level": 1
+				}
+			],
+			[
+				{
+					"block_idx": 679,
+					"level": 12
+				},
+				{
+					"block_idx": 705,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 710,
+					"level": 12
+				},
+				{
+					"block_idx": 711,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 705,
+					"level": 12
+				},
+				{
+					"block_idx": 679,
+					"level": 12
+				}
+			],
+			[
+				{
+					"block_idx": 680,
+					"level": 12
+				},
+				{
+					"block_idx": 713,
+					"level": 1
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 713,
+					"level": 1
+				},
+				{
+					"block_idx": 680,
+					"level": 12
+				}
+			],
+			[
+				{
+					"block_idx": 688,
+					"level": 1
+				},
+				{
+					"block_idx": 680,
+					"level": 12
+				},
+				{
+					"block_idx": 705,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 705,
+					"level": 12
+				},
+				{
+					"block_idx": 680,
+					"level": 12
+				},
+				{
+					"block_idx": 688,
+					"level": 1
+				}
+			],
+			[
+				{
+					"block_idx": 696,
+					"level": 12
+				},
+				{
+					"block_idx": 688,
+					"level": 1
+				},
+				{
+					"block_idx": 713,
+					"level": 1
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 713,
+					"level": 12
+				},
+				{
+					"block_idx": 688,
+					"level": 1
+				},
+				{
+					"block_idx": 696,
+					"level": 12
+				}
+			],
+			[
+				{
+					"block_idx": 682,
+					"level": 1
+				},
+				{
+					"block_idx": 696,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 690,
+					"level": 1
+				},
+				{
+					"block_idx": 696,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				}
+			],
+			[
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 686,
+					"level": 12
+				},
+				{
+					"block_idx": 687,
+					"level": 12
+				},
+				{
+					"block_idx": 648,
+					"level": 12
+				},
+				{
+					"block_idx": 690,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				}
+			],
+			[
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				},
+				{
+					"block_idx": 640,
+					"level": 1
+				}
+			]
+		],
+		"tileset_primary": "maptileset_inside",
+		"tileset_secondary": "maptileset_clouds_pyramid_inside",
+		"field_1A": 0
+	},
+	"label": "map_footer_clouds_pyramid_inside_tomb",
+	"type": "footer",
+	"smart_shapes": {}
+}

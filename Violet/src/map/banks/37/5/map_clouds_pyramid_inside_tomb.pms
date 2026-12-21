@@ -1,0 +1,105 @@
+{
+	"data": {
+		"footer": "map_footer_clouds_pyramid_inside_tomb",
+		"events": {
+			"person_cnt": 0,
+			"warp_cnt": 2,
+			"trigger_cnt": 0,
+			"signpost_cnt": 2,
+			"persons": [],
+			"warps": [
+				{
+					"x": "3",
+					"y": "9",
+					"level": 0,
+					"target_warp_idx": "2",
+					"target_map": "4",
+					"target_bank": "37"
+				},
+				{
+					"x": "4",
+					"y": "9",
+					"level": 0,
+					"target_warp_idx": "2",
+					"target_map": "4",
+					"target_bank": "37"
+				}
+			],
+			"triggers": [],
+			"signposts": [
+				{
+					"x": "3",
+					"y": "3",
+					"level": 0,
+					"type": 0,
+					"flag": 0,
+					"value": {
+						"item": {
+							"item": 0,
+							"flag": 0,
+							"amount": 0,
+							"chunk": 0
+						},
+						"script": "ow_script_clouds_pyramid_tomb_sign",
+						"treasure_map": {
+							"item": 0,
+							"idx": 0,
+							"amount": 0,
+							"center_x": 0,
+							"center_y": 0
+						}
+					}
+				},
+				{
+					"x": "4",
+					"y": "3",
+					"level": 0,
+					"type": 0,
+					"flag": 0,
+					"value": {
+						"item": {
+							"item": 0,
+							"flag": 0,
+							"amount": 0,
+							"chunk": 0
+						},
+						"script": "ow_script_clouds_pyramid_tomb_sign",
+						"treasure_map": {
+							"item": 0,
+							"idx": 0,
+							"amount": 0,
+							"center_x": 0,
+							"center_y": 0
+						}
+					}
+				}
+			]
+		},
+		"levelscripts": 0,
+		"connections": {
+			"connection_cnt": 0,
+			"connections": []
+		},
+		"music": "MUS_CLOUDS_SILENT",
+		"footer_idx": 209,
+		"namespace": "MAP_DESERT_VILLAGE",
+		"flash_type": "FLASH_NONE",
+		"weather": "MAP_WEATHER_INSIDE",
+		"type": "MAP_TYPE_BASEMENT",
+		"bike_usable": "1",
+		"flags": {
+			"allow_escape_rope": "1",
+			"allow_run": 0,
+			"show_name": 0,
+			"flag_3": 0,
+			"flag_4": 0,
+			"flag_5": 0,
+			"flag_6": 0,
+			"flag_7": 0
+		},
+		"level": 0,
+		"battle_style": "BATTLE_TYPE_RANDOM"
+	},
+	"label": "map_clouds_pyramid_inside_tomb",
+	"type": "header"
+}

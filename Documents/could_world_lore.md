@@ -19,6 +19,7 @@
 - See themselves as guardians of the world:
     - Scarcely used their terraforming capabilities
     - Did not abuse the time stone (?)
+- Dark Queen conquered the realm of Pharao Hores, whos is buried in the pyramid
 - Dark Queen stole the time stone
     - Uprising against the Chrones using the time stone
         - Controlled Celebi and manipulated time

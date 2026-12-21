@@ -1397,6 +1397,16 @@
 				"map_desert_village_clouds",
 				"src/map/banks/37/3/map_desert_village_clouds.pms",
 				"MAP_DESERT_VILLAGE"
+			],
+			"4": [
+				"map_clouds_pyramid_inside_main",
+				"src/map/banks/37/4/map_clouds_pyramid_inside_main.pms",
+				"MAP_DESERT_VILLAGE"
+			],
+			"5": [
+				"map_clouds_pyramid_inside_tomb",
+				"src/map/banks/37/5/map_clouds_pyramid_inside_tomb.pms",
+				"MAP_DESERT_VILLAGE"
 			]
 		},
 		"38": {
@@ -2465,6 +2475,14 @@
 		"map_footer_desert_village_clouds": [
 			207,
 			"src/map/banks/37/3/map_footer_desert_village_clouds.pms"
+		],
+		"map_footer_clouds_pyramid_inside_main": [
+			208,
+			"src/map/banks/37/4/map_footer_clouds_pyramid_inside_main.pms"
+		],
+		"map_footer_clouds_pyramid_inside_tomb": [
+			209,
+			"src/map/banks/37/5/map_footer_clouds_pyramid_inside_tomb.pms"
 		]
 	},
 	"tilesets_primary": {
@@ -2581,7 +2599,8 @@
 		"maptileset_cloud_forest": "src/map/tileset/maptileset_cloud_forest.pms",
 		"maptileset_clouds_sun_moon_tower_outside": "src/map/tileset/maptileset_clouds_sun_moon_tower_outside.pms",
 		"maptileset_sun_moon_tower_inside": "src/map/tileset/maptileset_sun_moon_tower_inside.pms",
-		"maptileset_clouds_pyramid": "src/map/tileset/maptileset_clouds_pyramid.pms"
+		"maptileset_clouds_pyramid": "src/map/tileset/maptileset_clouds_pyramid.pms",
+		"maptileset_clouds_pyramid_inside": "src/map/tileset/maptileset_clouds_pyramid_inside.pms"
 	},
 	"gfxs_primary": {
 		"gfx_maptileset12Tiles": "asset/gfx/tileset/gfx_maptileset12.png",
@@ -2688,6 +2707,7 @@
 		"gfx_maptileset_cloud_forestTiles": "asset/gfx/tileset/gfx_maptileset_cloud_forest.png",
 		"gfx_maptileset_clouds_sun_moon_tower_outsideTiles": "asset/gfx/tileset/gfx_maptileset_clouds_sun_moon_tower_outside.png",
 		"gfx_maptileset_clouds_sun_moon_tower_insideTiles": "asset/gfx/tileset/gfx_maptileset_clouds_sun_moon_tower_inside.png",
-		"gfx_maptileset_clouds_pyramidTiles": "asset/gfx/tileset/gfx_maptileset_clouds_pyramid.png"
+		"gfx_maptileset_clouds_pyramidTiles": "asset/gfx/tileset/gfx_maptileset_clouds_pyramid.png",
+		"gfx_maptileset_clouds_pyramid_insideTiles": "asset/gfx/tileset/gfx_maptileset_clouds_pyramid_inside.png"
 	}
 }

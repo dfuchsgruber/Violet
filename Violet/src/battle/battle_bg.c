@@ -269,6 +269,12 @@ const battle_bg battle_bgs[256] = {
         NULL, NULL,
         gfx_battle_bg_moon_towerPal,
     },
+    [BATTLE_BG_CLOUDS_PYRAMID] = {
+        gfx_battle_bg_clouds_pyramidTiles,
+        gfx_battle_bg_clouds_pyramidMap,
+        NULL, NULL,
+        gfx_battle_bg_clouds_pyramidPal,
+    },
 };
 
 
@@ -353,6 +359,7 @@ void bsc_cmd_xEB_set_type_to_terrain() {
 		type = TYPE_NORMAL;
 		break;
     case BATTLE_BG_GRAVEYARD:
+    case BATTLE_BG_CLOUDS_PYRAMID:
         type = TYPE_GEIST;
         break;
     case BATTLE_BG_ARDEAL:
@@ -427,6 +434,7 @@ const u16 terrain_moves[] = {
     [BATTLE_BG_POKESTOP_RESTAURANT] = ATTACK_TRIPLETTE,
     [BATTLE_BG_SUN_TOWER] = ATTACK_KONFUSION,
     [BATTLE_BG_MOON_TOWER] = ATTACK_MONDGEWALT,
+    [BATTLE_BG_CLOUDS_PYRAMID] = ATTACK_FINSTERAURA,
 };
 
 void bsc_cmd_xCC_set_terrain_based_move(){

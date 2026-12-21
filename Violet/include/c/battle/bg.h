@@ -74,6 +74,7 @@ extern const unsigned short gfx_battle_bg_ice_caveTiles[];
 extern const unsigned short gfx_battle_bg_pokestop_restaurantTiles[];
 extern const unsigned short gfx_battle_bg_sun_towerTiles[];
 extern const unsigned short gfx_battle_bg_moon_towerTiles[];
+extern const LZ77COMPRESSED gfx_battle_bg_clouds_pyramidTiles;
 
 extern const unsigned short gfx_battle_bg_capturedPal[];
 extern const unsigned short gfx_battle_bg_cavePal[];
@@ -111,6 +112,7 @@ extern const unsigned short gfx_battle_bg_ice_cavePal[];
 extern const unsigned short gfx_battle_bg_sun_towerPal[];
 extern const unsigned short gfx_battle_bg_pokestop_restaurantPal[];
 extern const unsigned short gfx_battle_bg_moon_towerPal[];
+extern const LZ77COMPRESSED gfx_battle_bg_clouds_pyramidPal;
 
 extern const unsigned short gfx_battle_bg_capturedMap[];
 extern const unsigned short gfx_battle_bg_caveMap[];
@@ -148,6 +150,7 @@ extern const unsigned short gfx_battle_bg_ice_caveMap[];
 extern const unsigned short gfx_battle_bg_pokestop_restaurantMap[];
 extern const unsigned short gfx_battle_bg_sun_towerMap[];
 extern const unsigned short gfx_battle_bg_moon_towerMap[];
+extern const LZ77COMPRESSED gfx_battle_bg_clouds_pyramidMap;
 
 // Battle anim bg
 extern const unsigned short gfx_stance_changeTiles[];

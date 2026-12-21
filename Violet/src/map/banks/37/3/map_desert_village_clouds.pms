@@ -217,8 +217,8 @@
 					"y": "11",
 					"level": 0,
 					"target_warp_idx": 0,
-					"target_map": 0,
-					"target_bank": 0
+					"target_map": "4",
+					"target_bank": "37"
 				}
 			],
 			"triggers": [],

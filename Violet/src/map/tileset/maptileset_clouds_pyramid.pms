@@ -29520,10 +29520,10 @@
 				"field_7": 0
 			},
 			{
-				"behaviour": 0,
+				"behaviour": "MB_CAVE_DOOR",
 				"hm_usage": 0,
 				"argument": 0,
-				"battle_bg": 0,
+				"battle_bg": "BATTLE_BG_SKY_ISLAND",
 				"encounter_type": 0,
 				"cloud_type": 0,
 				"priority": 0,
