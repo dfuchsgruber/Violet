@@ -2837,4 +2837,47 @@ const trainer_pokemon trainer_party_x218_desert_village_clouds_treasure_hunter[]
 	{.level = 38, .species = POKEMON_BRONZONG},
 };
 
+const trainer_pokemon trainer_party_x219_tafelberg_clouds_ancient_guard_yellow[] = {
+	{.held_item = ITEM_LICHTLEHM, .moves_set = true, 
+		.moves = {
+			ATTACK_REFLEKTOR, ATTACK_LICHTSCHILD, 
+			ATTACK_PSYCHOKINESE, ATTACK_ERDKRAEFTE
+		}, 
+		.level = 40, .species = POKEMON_LEPUMENTAS, 
+		.evs = {[STAT_HP] = 252, [STAT_SPECIAL_ATTACK] = 252, [STAT_SPEED] = 4}, 
+		.nature_set = true, .evs_set = true, .pid = {.fields = {.nature = NATURE_MAESSIG}}},
+	{.held_item = ITEM_OFFENSIVWESTE, .moves_set = true, 
+		.moves = {
+			ATTACK_STEINKANTE, ATTACK_ERDBEBEN
+			, ATTACK_KREUZSCHERE, ATTACK_EISENSCHWEIF,
+		}, .level = 40, .species = POKEMON_ARMALDO, 
+		.evs = {[STAT_ATTACK] = 252, [STAT_HP] = 252, [STAT_DEFENSE] = 4}, 
+		.nature_set = true, .evs_set = true, .pid = {.fields = {.nature = NATURE_HART}}
+	},
+	{.held_item = ITEM_UEBERRESTE, .moves_set = true, 
+		.moves = {
+			ATTACK_ERDBEBEN, ATTACK_EISENSCHWEIF,
+			 ATTACK_FLUCH, ATTACK_DONNERZAHN}, 
+			 .level = 40, .species = POKEMON_STAHLOS,
+		 .evs = {[STAT_HP] = 252, [STAT_ATTACK] = 252, [STAT_DEFENSE] = 4}, 
+		 .nature_set = true, .evs_set = true, .pid = {.fields = {.nature = NATURE_SACHT}}},
+	{.held_item = ITEM_WAHLBAND, .moves_set = true, .moves = {
+		ATTACK_EISSPLITTER, ATTACK_ERDBEBEN,
+		 ATTACK_STEINKANTE, ATTACK_KRAFTKOLOSS}, 
+		 .level = 40, .species = POKEMON_MAMUTEL, 
+		 .evs = {[STAT_HP] = 252, [STAT_ATTACK] = 252, [STAT_SPEED] = 4}, 
+		 .nature_set = true, .evs_set = true, .pid = {.fields = {.nature = NATURE_HART}}},
+};
+
+const trainer_pokemon trainer_party_x21a_clouds_desert_trainer_0[] = {
+	{.level = 36, .species = POKEMON_SANDAMER},
+	{.level = 37, .species = POKEMON_VIBRAVA},
+};
+
+const trainer_pokemon trainer_party_x21b_clouds_desert_trainer_1[] = {
+	{.level = 35, .species = POKEMON_BRONZEL},
+	{.level = 36, .species = POKEMON_SANDAN},
+	{.level = 35, .species = POKEMON_GEOROK},
+};
+
 #endif

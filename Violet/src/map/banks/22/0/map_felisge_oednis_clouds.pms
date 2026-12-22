@@ -553,7 +553,7 @@
 		},
 		"levelscripts": "lscr_route_2_east_clouds",
 		"connections": {
-			"connection_cnt": 2,
+			"connection_cnt": 3,
 			"connections": [
 				{
 					"direction": "MAP_CONNECTION_EAST",
@@ -568,6 +568,14 @@
 					"displacement": 0,
 					"bank": "3",
 					"map_idx": "21",
+					"field_A": 0,
+					"field_B": 0
+				},
+				{
+					"direction": "MAP_CONNECTION_WEST",
+					"displacement": "8",
+					"bank": "39",
+					"map_idx": 0,
 					"field_A": 0,
 					"field_B": 0
 				}

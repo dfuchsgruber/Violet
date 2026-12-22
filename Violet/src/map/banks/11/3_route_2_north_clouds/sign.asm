@@ -1,7 +1,7 @@
 .include "overworld_script.s"
 .include "callstds.s"
 .include "specials.s"
-.include "unown_messages.s"
+.include "unown_message.s"
 .include "flags.s"
 .include "ordinals.s"
 
@@ -12,12 +12,7 @@ ow_script_route_2_clouds_ruins_entrance_sign:
     checkflag FLAG_UNOWN_ENABLED
     gotoif NOT_EQUAL ow_script_unown_not_enabled
     lockall
-    setvar 0x8004 UNOWN_MESSAGE_BY_HEADER
-    setvar 0x8005 11
-    setvar 0x8006 4
-    special SPECIAL_UNOWN_MESSAGE_PRINT
-    waitstate
-    special SPECIAL_UNOWN_MESSAGE_REMOVE
+    print_unown_message_by_header bank=11 map_idx=4
     releaseall
     end
 

@@ -1425,6 +1425,18 @@
 				"src/map/banks/38/2/map_moon_tower_inside.pms",
 				"MAP_SUN_MOON_TOWER"
 			]
+		},
+		"39": {
+			"0": [
+				"map_desert_clouds",
+				"src/map/banks/39/map_desert_clouds.pms",
+				"MAP_KAKTUSLABYRINTH"
+			],
+			"1": [
+				"map_desert_clouds_ruins",
+				"src/map/banks/39/1/map_desert_clouds_ruins.pms",
+				"MAP_KAKTUSLABYRINTH"
+			]
 		}
 	},
 	"footers": {
@@ -2483,6 +2495,14 @@
 		"map_footer_clouds_pyramid_inside_tomb": [
 			209,
 			"src/map/banks/37/5/map_footer_clouds_pyramid_inside_tomb.pms"
+		],
+		"map_footer_desert_clouds": [
+			210,
+			"src/map/banks/39/map_footer_desert_clouds.pms"
+		],
+		"map_footer_desert_clouds_ruins": [
+			211,
+			"src/map/banks/39/1/map_footer_desert_clouds_ruins.pms"
 		]
 	},
 	"tilesets_primary": {

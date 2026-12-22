@@ -5817,6 +5817,38 @@ const trainer trainers[TRAINER_CNT] = {
         .pokemon_cnt = ARRAY_COUNT(trainer_party_x218_desert_village_clouds_treasure_hunter),
         .party = trainer_party_x218_desert_village_clouds_treasure_hunter,
     },
+    [0x219] = {
+         .trainerclass = TRAINERCLASS_ANTIKE_WACHE,
+        .encounter = 0,
+        .gender = 0,
+        .sprite = 81,
+        .name = LANGDEP(PSTRING("Denob"), PSTRING("Undorg")),
+        .ai = TRAINER_AI_NO_EFFECTLESS_OR_NEGATIVE_EFFECTS,
+        .pokemon_cnt = ARRAY_COUNT(trainer_party_x219_tafelberg_clouds_ancient_guard_yellow),
+        .party = trainer_party_x219_tafelberg_clouds_ancient_guard_yellow,
+    },
+    [0x21A] = {
+        .trainerclass = TRAINERCLASS_RUINENMANIAC,
+        .encounter = 1,
+        .gender = 0,
+        .sprite = 4,
+        .name = LANGDEP(PSTRING("Maurizius"), PSTRING("Maurizius")),
+        .ai = TRAINER_AI_NO_EFFECTLESS_OR_NEGATIVE_EFFECTS,
+        .rematch_flag_idx = 369,
+        .pokemon_cnt = ARRAY_COUNT(trainer_party_x21a_clouds_desert_trainer_0),
+        .party = trainer_party_x21a_clouds_desert_trainer_0,
+    },
+    [0x21B] = {
+        .trainerclass = TRAINERCLASS_RUINENMANIAC,
+        .encounter = 1,
+        .gender = 0,
+        .sprite = 4,
+        .name = LANGDEP(PSTRING("Albrecht"), PSTRING("Albrecht")),
+        .ai = TRAINER_AI_NO_EFFECTLESS_OR_NEGATIVE_EFFECTS,
+        .rematch_flag_idx = 370,
+        .pokemon_cnt = ARRAY_COUNT(trainer_party_x21b_clouds_desert_trainer_1),
+        .party = trainer_party_x21b_clouds_desert_trainer_1,
+    },
 
 
 

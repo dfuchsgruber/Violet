@@ -23,6 +23,7 @@ typedef worldmap_position_t worldmap_position_bank[];
 #define WORLDMAP_POSITION_KRANZDORF {.x = 13, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_GROUND,}
 #define WORLDMAP_POSITION_KRANZDORF_CLOUDS {.x = 13, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_CLOUDS,}
 #define WORLDMAP_POSITION_BASIS_TROCKENTAG {.x = 16, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_GROUND,}
+#define WORLDMAP_POSITION_BASIS_TROCKENTAG_CLOUDS {.x = 16, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_CLOUDS,}
 #define WORLDMAP_POSITION_TAFELBERG_WEST {.x = 19, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_GROUND,}
 #define WORLDMAP_POSITION_TAFELBERG_WEST_CLOUDS {.x = 19, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_CLOUDS,}
 #define WORLDMAP_POSITION_KASKADA {.x = 20, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_GROUND,}
@@ -200,9 +201,14 @@ static const worldmap_position_bank worldmap_postition_bank_37_basis_trockentag 
     [0] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
     [1] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
     [2] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
-    [3] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
-    [4] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
-    [5] = WORLDMAP_POSITION_BASIS_TROCKENTAG,
+    [3] = WORLDMAP_POSITION_BASIS_TROCKENTAG_CLOUDS,
+    [4] = WORLDMAP_POSITION_BASIS_TROCKENTAG_CLOUDS,
+    [5] = WORLDMAP_POSITION_BASIS_TROCKENTAG_CLOUDS,
+};
+
+static const worldmap_position_bank worldmap_position_bank_39_desert_clouds = {
+    [0] = {.x = 17, .y = 5, .width = 2, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_CLOUDS,}, // Kaktuslabyrinth Clouds
+    [1] = {.x = 17, .y = 5, .width = 1, .height = 1, .worldmap_idx = WORLDMAP_THETO, .layer = WORLDMAP_LAYER_CLOUDS,}, // Kaktuslabyrinth Clouds Ruins
 };
 
 static const worldmap_position_bank worldmap_position_bank_8_kaskada = {
@@ -484,4 +490,5 @@ const worldmap_position_t *const worldmap_positions[256] = {
     [2] = worldmap_positions_bank_2,
     [126] = worldmap_positions_bank_126,
     [38] = worldmap_positions_bank_38,
+    [39] = worldmap_position_bank_39_desert_clouds,
 };
